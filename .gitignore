@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs / misc
+*.log
+node_modules/
