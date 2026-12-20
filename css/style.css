@@ -734,42 +734,6 @@ li .spin {
   color: var(--ink);
   opacity: 0.78;
 }
-
-/* Contact: stage the focus, other fields recede while one is in use */
-.copy {
-  margin: 0.75rem 0 0;
-}
-.copy[hidden] {
-  display: none;
-}
-.copy svg {
-  transition:
-    opacity 0.25s,
-    filter 0.25s,
-    transform 0.25s;
-}
-.copy .i-check {
-  position: absolute;
-  opacity: 0;
-  filter: blur(4px);
-  transform: scale(0.5);
-}
-.copy.done .i-copy {
-  opacity: 0;
-  filter: blur(4px);
-  transform: scale(0.5);
-}
-.copy.done .i-check {
-  opacity: 1;
-  filter: none;
-  transform: none;
-}
-.copy {
-  position: relative;
-}
-.copy.done {
-  animation: pulse 0.5s var(--spring);
-}
 form {
   display: grid;
   gap: 1rem;
@@ -937,8 +901,7 @@ button.pulse {
     pointer-events: auto;
   }
   .actions .btn,
-  form .btn,
-  .copy {
+  form .btn {
     width: 100%;
   }
   /* Name, status and role on the left, full tall photo on the right, then summary and buttons.
@@ -1142,10 +1105,27 @@ button.pulse {
     grid-column: 2;
   }
 }
-
 /* Phone showing the desktop layout */
 @media (min-width: 721px) and (orientation: portrait) {
   .hero {
     min-height: 0;
   }
+}
+.status {
+  margin-top: 14px;
+}
+#aboutText {
+  max-width: 70ch;
+  margin: -0.75rem 0 1.5rem;
+}
+.tag {
+  display: inline-block;
+  font-style: normal;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--accent);
+  margin-bottom: 0.6rem;
 }

@@ -3,10 +3,12 @@ const PROFILE = {
   name: "Yea Nyka",
   title: "Business Analyst-QA",
   summary:
-    "IT graduate with hands-on internship experience in system testing, quality checking, and technical documentation. Detail-oriented, with strong analytical thinking and clear communication in English and Khmer.",
+    "IT student at the Royal University of Phnom Penh with hands-on internship experience at Forte Insurance in system testing, quality checking and technical documentation. Detail-oriented and analytical, and I communicate clearly in English and Khmer.",
+  about:
+    "I am an IT student at the Royal University of Phnom Penh. Alongside my degree, I have studied web development at ETECT and general English at CAM-ASEAN English Language Institute, building skills in HTML, CSS, JavaScript, Java and C#. Through my studies and internships, I have gained hands-on experience in system testing, quality checking and technical documentation. I am detail-oriented, with strong analytical thinking and problem-solving skills, and I enjoy learning new technologies and turning what I learn into practical work. I communicate clearly in English and Khmer, and I am looking for an opportunity to grow as a Business Analyst and QA professional.",
   email: "nyka@gmail.com",
   phone: "012123456",
-  location: "Sen Sok, Phnom Penh",
+  location: "Street 138,Teuk Thla ,Sen Sok, Phnom Penh",
   languages: [
     { name: "Khmer", level: "Native" },
     { name: "English", level: "Advanced" },
@@ -104,12 +106,38 @@ const PROFILE = {
   ],
   projects: [
     {
+      name: "Auto Insurance Project",
+      type: "Work",
+      description:
+        "Auto insurance portal covering new business, renewals and Click to Protect sales through ACLEDA, AMK and KBP. I tested quotations, policy and payment status, and the full flow from product selection to payment.",
+    },
+    {
+      name: "Travel Insurance Project",
+      type: "Work",
+      description:
+        "Travel insurance sales and policy management. I tested quotation creation, premium calculation and policy issuance.",
+    },
+    {
+      name: "LMS Project",
+      type: "Work",
+      description:
+        "Learning management system for Forte staff and partners. I tested course access, lesson content, user accounts and progress tracking.",
+    },
+    {
+      name: "Personal Accident Insurance Project",
+      type: "Work",
+      description:
+        "Personal accident insurance sales and policy management. I tested plan selection, policy issuance and certificate generation.",
+    },
+    {
       name: "Product Management System",
+      type: "School",
       description:
         "School web project for managing product records, with features to add, view, update, delete and search products. Designed to keep product information organized and easy to find.",
     },
     {
       name: "Learning Management System",
+      type: "School",
       description:
         "School web project for preparing and organizing courses so students can learn on their own, at their own pace, with easy access to lessons and learning materials.",
     },
@@ -148,6 +176,7 @@ async function loadProfile() {
     $("name").textContent = p.name;
     $("title").textContent = p.title;
     $("summary").textContent = p.summary;
+    $("aboutText").textContent = p.about;
 
     const row = (list, name, sub, value) => {
       const li = el("li");
@@ -205,26 +234,15 @@ async function loadProfile() {
 
     p.projects.forEach((pr) => {
       const li = el("li");
-      li.append(el("strong", pr.name), el("span", pr.description));
+      li.append(
+        el("em", pr.type, "tag"),
+        el("strong", pr.name),
+        el("span", pr.description),
+      );
       $("projectList").append(li);
     });
 
     $("contactInfo").textContent = `${p.email} · ${p.phone} · ${p.location}`;
-    const cp = $("copyEmail");
-    cp.hidden = false;
-    cp.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(p.email);
-      } catch {
-        return;
-      }
-      cp.classList.add("done");
-      cp.lastElementChild.textContent = "Copied";
-      setTimeout(() => {
-        cp.classList.remove("done");
-        cp.lastElementChild.textContent = "Copy email";
-      }, 1800);
-    });
   } catch {
     $("summary").textContent =
       "Could not load profile data. Please refresh the page.";
