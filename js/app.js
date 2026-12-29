@@ -238,8 +238,7 @@ async function loadProfile() {
       );
       $("projectList").append(li);
     });
-
-    $("contactInfo").textContent = `${p.email} · ${p.phone} · ${p.location}`;
+  $("contactInfo").textContent = `${p.email} · ${p.phone} · ${p.location}`;
   } catch {
     $("summary").textContent =
       "Could not load profile data. Please refresh the page.";
