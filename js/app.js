@@ -6,9 +6,6 @@ const PROFILE = {
     "IT student at the Royal University of Phnom Penh with hands-on internship experience at Forte Insurance in system testing, quality checking and technical documentation. Detail-oriented and analytical, and I communicate clearly in English and Khmer.",
   about:
     "I am an IT student at the Royal University of Phnom Penh. Alongside my degree, I have studied web development at ETECT and general English at CAM-ASEAN English Language Institute, building skills in HTML, CSS, JavaScript, Java and C#. Through my studies and internships, I have gained hands-on experience in system testing, quality checking and technical documentation. I am detail-oriented, with strong analytical thinking and problem-solving skills, and I enjoy learning new technologies and turning what I learn into practical work. I communicate clearly in English and Khmer, and I am looking for an opportunity to grow as a Business Analyst and QA professional.",
-  email: "nyka@gmail.com",
-  phone: "012123456",
-  location: "Street 138,Teuk Thla ,Sen Sok, Phnom Penh",
   languages: [
     { name: "Khmer", level: "Native" },
     { name: "English", level: "Advanced" },

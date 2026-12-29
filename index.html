@@ -9,7 +9,10 @@
       content="Portfolio of Yea Nyka, IT student and Business Analyst in Phnom Penh."
     />
     <meta property="og:title" content="Yea Nyka, Business Analyst-QA " />
-    <meta property="og:description" content="Business Analyst-QA in Phnom Penh. Testing, requirements and documentation." />
+    <meta
+      property="og:description"
+      content="Business Analyst-QA in Phnom Penh. Testing, requirements and documentation."
+    />
     <meta property="og:image" content="img/nyka.jpg" />
     <link rel="icon" href="img/nyka.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,6 +22,10 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
   </head>
   <body>
     <header class="site-header">
@@ -78,13 +85,6 @@
           <p class="lead" id="summary"></p>
           <div class="actions">
             <a class="btn ghost" href="#experience">Experience</a>
-            <a
-              class="btn ghost"
-              href="img/CV.pdf"
-              target="_blank"
-              rel="noopener"
-              >Download CV</a
-            >
             <a class="btn" href="#contact">Get in touch</a>
           </div>
         </div>
@@ -162,33 +162,42 @@
       </section>
 
       <section id="contact">
-        <h2>Contact</h2>
-        <p class="muted" id="contactInfo"></p>
-        <p class="muted">
-          <a
-            href="https://www.linkedin.com/in/yeanyka"
-            target="_blank"
-            rel="noopener"
-            >LinkedIn</a
-        </p>
-        <form id="contactForm" novalidate>
-          <label>Name <input name="name" required autocomplete="name" /></label>
-          <label
-            >Email
-            <input name="email" type="email" required autocomplete="email"
-          /></label>
-          <label
-            >Message
-            <textarea
-              name="message"
-              rows="5"
-              required
-              maxlength="2000"
-            ></textarea>
-          </label>
-          <button class="btn" type="submit">Send message</button>
-          <p id="formStatus" role="status"></p>
-        </form>
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow">CONTACT ME</p>
+            <h2>Let’s talk<br />about you</h2>
+            <a
+              class="linkedin"
+              href="https://www.linkedin.com/in/yeanyka"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+              <span>Connect on LinkedIn</span>
+            </a>
+          </div>
+          <form id="contactForm" novalidate>
+            <h3>Send me a message</h3>
+            <label
+              >Name <input name="name" required autocomplete="name"
+            /></label>
+            <label
+              >Email
+              <input name="email" type="email" required autocomplete="email"
+            /></label>
+            <label
+              >Message
+              <textarea
+                name="message"
+                rows="4"
+                required
+                maxlength="2000"
+              ></textarea>
+            </label>
+            <button class="btn" type="submit">Send message</button>
+            <p id="formStatus" role="status"></p>
+          </form>
+        </div>
       </section>
     </main>
 
