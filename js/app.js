@@ -1,4 +1,4 @@
-// ---- Your content lives here. Edit it, save, and redeploy. ----
+﻿// ---- Your content lives here. Edit it, save, and redeploy. ----
 const PROFILE = {
   name: "Yea Nyka",
   title: "Business Analyst-QA",
@@ -238,7 +238,6 @@ async function loadProfile() {
       );
       $("projectList").append(li);
     });
-  $("contactInfo").textContent = `${p.email} · ${p.phone} · ${p.location}`;
   } catch {
     $("summary").textContent =
       "Could not load profile data. Please refresh the page.";
